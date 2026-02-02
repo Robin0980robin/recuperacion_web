@@ -1,0 +1,56 @@
+###
+### EJEMPLO DE PRUEBAS REST PARA LA API DE CITAS
+### Archivo compatible con REST Client (VSCode) o Postman
+###
+
+### Variables
+@baseUrl = http://localhost:3002
+
+### 1. CREAR UNA CITA (POST)
+POST {{baseUrl}}/recup-citas
+Content-Type: application/json
+
+{
+  "recup_codigo": "CITA-001",
+  "recup_fechahora": "2026-02-10T14:00:00",
+  "recup_motivo": "Consulta general",
+  "recup_estado": "EN CURSO",
+  "recup_diagnostico": null,
+  "recup_pacienteid": 1,
+  "recup_medicoid": 1
+}
+
+### 2. CREAR OTRA CITA
+POST {{baseUrl}}/recup-citas
+Content-Type: application/json
+
+{
+  "recup_codigo": "CITA-002",
+  "recup_fechahora": "2026-02-11T10:30:00",
+  "recup_motivo": "Control de presión",
+  "recup_estado": "EN CURSO",
+  "recup_diagnostico": null,
+  "recup_pacienteid": 1,
+  "recup_medicoid": 1
+}
+
+### 3. LISTAR TODAS LAS CITAS (GET)
+GET {{baseUrl}}/recup-citas
+
+### 4. OBTENER UNA CITA POR ID
+GET {{baseUrl}}/recup-citas/1
+
+### 5. ACTUALIZAR UNA CITA (PATCH)
+PATCH {{baseUrl}}/recup-citas/1
+Content-Type: application/json
+
+{
+  "recup_estado": "COMPLETADA",
+  "recup_diagnostico": "Paciente con gripe, se le prescribió reposo"
+}
+
+### 6. ELIMINAR UNA CITA (DELETE)
+DELETE {{baseUrl}}/recup-citas/2
+
+### 7. LISTAR NUEVAMENTE PARA VERIFICAR CAMBIOS
+GET {{baseUrl}}/recup-citas

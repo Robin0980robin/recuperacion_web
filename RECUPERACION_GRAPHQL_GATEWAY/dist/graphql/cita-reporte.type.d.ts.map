@@ -1,0 +1,1 @@
+{"version":3,"file":"cita-reporte.type.d.ts","sourceRoot":"","sources":["../../src/graphql/cita-reporte.type.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,QAAQ,EAAE,MAAM,aAAa,CAAC;AAEvC,qBACa,eAAe;IAE1B,UAAU,EAAG,MAAM,CAAC;IAGpB,YAAY,EAAG,MAAM,CAAC;IAGtB,gBAAgB,EAAG,MAAM,CAAC;IAG1B,eAAe,EAAG,MAAM,CAAC;IAGzB,KAAK,EAAG,QAAQ,EAAE,CAAC;CACpB"}

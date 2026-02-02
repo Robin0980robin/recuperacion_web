@@ -1,0 +1,1 @@
+{"version":3,"file":"paciente.type.d.ts","sourceRoot":"","sources":["../../src/graphql/paciente.type.ts"],"names":[],"mappings":"AAEA,qBACa,YAAY;IAEvB,gBAAgB,EAAG,MAAM,CAAC;IAG1B,YAAY,EAAG,MAAM,CAAC;IAGtB,oBAAoB,EAAG,MAAM,CAAC;IAG9B,qBAAqB,EAAG,MAAM,CAAC;IAG/B,eAAe,EAAG,MAAM,CAAC;IAGzB,WAAW,EAAG,MAAM,CAAC;IAGrB,cAAc,EAAG,MAAM,CAAC;CACzB"}
